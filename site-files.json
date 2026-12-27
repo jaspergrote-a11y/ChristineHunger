@@ -1,0 +1,12 @@
+[
+  "index.html",
+  "produkte.html",
+  ".nojekyll",
+  ".github/workflows/pages.yml",
+  "assets/cookbook.css",
+  "assets/starter.css",
+  "assets/cookbook.js",
+  "recipe-template.html",
+  "product-template.html",
+  "recipe.schema.json"
+]
