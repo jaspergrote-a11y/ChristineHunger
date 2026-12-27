@@ -1,6 +1,48 @@
 {
   "book_title": "Christine Hunger",
-  "recipes": [],
+  "recipes": [
+    {
+      "id": "1098-78679",
+      "title": "Osterzopf als Kranz",
+      "category": "sweet",
+      "source_name": "WhatsApp-Gruppe Christine Hunger, geteilter Scan Osterzopf.pdf",
+      "source_url": null,
+      "servings": "1 Kranz",
+      "time": "Gehzeit ca. 2 Stunden; Backzeit ca. 25 Minuten",
+      "ingredients": [
+        "500 g Mehl",
+        "40 g frische Hefe oder 2 Päckchen Trockenhefe",
+        "150 g Zucker",
+        "1 Ei",
+        "1 TL Salz",
+        "250 g saure Sahne oder Milch",
+        "100 g weiche Butter",
+        "40 g gehackte Mandeln",
+        "150 g kernlose Rosinen",
+        "1 cl Rum",
+        "1 unbehandelte Zitrone",
+        "1 Eigelb",
+        "3 EL Milch",
+        "Grober Zucker, Menge nicht angegeben",
+        "Hagelzucker, Menge nicht angegeben"
+      ],
+      "steps": [
+        "Trockene Zutaten mischen",
+        "Teig anrühren",
+        "Kneten und gehen lassen",
+        "Kranz formen",
+        "Erste Backrunde",
+        "Bestreichen und fertig backen",
+        "Mit Hagelzucker bestreuen"
+      ],
+      "notes": [
+        "PDF überschreibt Osterkranz, Chattext nennt Osterzopf",
+        "Einfrierabschnitt im Originalscan durchgestrichen und nicht übernommen"
+      ],
+      "illustration": "assets/illustrations/osterkranz.png",
+      "generated_pdf": "downloads/osterkranz.pdf"
+    }
+  ],
   "products": [],
   "recipe_fields": [
     "id",

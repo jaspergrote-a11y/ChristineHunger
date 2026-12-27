@@ -8,5 +8,8 @@
   "assets/cookbook.js",
   "recipe-template.html",
   "product-template.html",
-  "recipe.schema.json"
+  "recipe.schema.json",
+  "rezepte/osterkranz.html",
+  "assets/illustrations/osterkranz.jpg",
+  "downloads/osterkranz.pdf"
 ]
