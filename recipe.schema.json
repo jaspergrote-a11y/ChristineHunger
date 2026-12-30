@@ -41,6 +41,149 @@
       ],
       "illustration": "assets/illustrations/osterkranz.png",
       "generated_pdf": "downloads/osterkranz.pdf"
+    },
+    {
+      "id": "900000002",
+      "title": "Eisberg-Rotkohl-Salat mit Sesam-Dressing",
+      "category": "savory",
+      "source_name": "Nach einem Reel von Rosa kocht grün · Rezeptangaben aus der Caption",
+      "source_url": null,
+      "servings": "nicht angegeben",
+      "time": "nicht angegeben",
+      "ingredients": {
+        "Für den Salat": [
+          "1 kleiner Eisbergsalat",
+          "½ kleiner Rotkohl",
+          "2 Karotten",
+          "1 Gurke",
+          "1 Bund Koriander"
+        ],
+        "Für das Sesam-Dressing": [
+          "6 EL heller Sesam",
+          "5 EL Sojasauce",
+          "6 EL Wasser",
+          "1 TL Agavendicksaft",
+          "1 TL Reisessig",
+          "Saft von 1 Limette",
+          "1–2 EL Sesamöl",
+          "Salz und Chiliflocken zum Abschmecken"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Sesam-Dressing anrühren",
+          "body": "6 EL hellen Sesam bei mittlerer Temperatur goldig rösten. Mit 5 EL Sojasauce, 6 EL Wasser, 1 TL Agavendicksaft, 1 TL Reisessig, dem Saft von 1 Limette und 1–2 EL Sesamöl in einem Mörser oder Mixer leicht crushen. Nicht vollständig mixen, damit der Sesam noch Textur behält."
+        },
+        {
+          "title": "Gemüse fein schneiden",
+          "body": "1 kleinen Eisbergsalat, ½ kleinen Rotkohl, 2 Karotten und 1 Gurke in feine Streifen schneiden oder hobeln. Laut Quelle ist es wichtig, das Gemüse fein zu schneiden. 1 Bund Koriander hacken."
+        },
+        {
+          "title": "Salat einmassieren und abschmecken",
+          "body": "Das Gemüse mit dem Dressing vermengen und alles mit den Händen einmassieren. Mit Salz und Chiliflocken abschmecken."
+        }
+      ],
+      "illustration": "assets/illustrations/sesam-salat.jpg",
+      "generated_pdf": "downloads/eisberg-rotkohl-salat.pdf"
+    },
+    {
+      "id": "900000003",
+      "title": "Tofu Kung Pao mit Szechuanpfeffer",
+      "category": "savory",
+      "source_name": "Nach einem Rezept von Kuechengötter.de · aus der WhatsApp-Gruppe Christine Hunger",
+      "source_url": null,
+      "servings": "2 Portionen",
+      "time": "30–60 Minuten",
+      "ingredients": {
+        "Für die Sauce": [
+          "2 EL Sojasauce",
+          "1 EL Reiswein oder trockener Sherry",
+          "1 TL geröstetes Sesamöl",
+          "1 EL Reisessig, nach Möglichkeit dunkler Chinkiang-Essig",
+          "1 EL Zucker",
+          "1 TL Speisestärke",
+          "2 EL Wasser"
+        ],
+        "Für Tofu und Gemüse": [
+          "1 Stück Ingwer, etwa 4 cm lang",
+          "2 Knoblauchzehen",
+          "2 Frühlingszwiebeln",
+          "½ rote Paprika",
+          "1 grüne Chilischote",
+          "1 EL Speisestärke",
+          "300 g Tofu",
+          "Öl zum Braten und Frittieren, Menge nicht angegeben",
+          "1 TL Szechuanpfeffer",
+          "50 g geröstete, gesalzene Erdnusskerne",
+          "Salz"
+        ]
+      },
+      "steps": [
+        {
+          "title": "Sauce verrühren",
+          "body": "2 EL Sojasauce, 1 EL Reiswein oder trockenen Sherry, 1 TL geröstetes Sesamöl, 1 EL Reisessig, 1 EL Zucker und 1 TL Speisestärke mit 2 EL Wasser in einer kleinen Schüssel glatt verrühren. Beiseitestellen."
+        },
+        {
+          "title": "Gemüse vorbereiten",
+          "body": "1 Stück Ingwer von etwa 4 cm schälen und fein hacken. 2 Knoblauchzehen schälen und in dünne Scheiben schneiden. 2 Frühlingszwiebeln putzen, waschen und schräg in etwa 4 cm lange Stücke schneiden. ½ rote Paprika entkernen und mundgerecht schneiden. 1 grüne Chilischote putzen, entkernen und in Ringe schneiden."
+        },
+        {
+          "title": "Tofu knusprig frittieren",
+          "body": "300 g Tofu in einem sauberen Tuch gut ausdrücken und in etwa 2 cm große Würfel schneiden. Mit 1 EL Speisestärke vermischen. In einem Wok etwa eine Fingerhöhe Öl erhitzen. Das Öl ist heiß genug, wenn an einem hineingehaltenen Holzstäbchen sofort kleine Bläschen aufsteigen. Die Tofuwürfel darin 5–6 Minuten knusprig frittieren und zwischendurch wenden. Mit einem Schaumlöffel herausnehmen und auf Küchenpapier entfetten."
+        },
+        {
+          "title": "Wokgericht fertigstellen",
+          "body": "Das Frittieröl bis auf 2 EL aus dem Wok gießen. 1 TL Szechuanpfeffer im heißen Öl bei großer Hitze etwa 30 Sekunden anrösten, bis er duftet. Den gehackten Ingwer und die geschnittenen Knoblauchzehen etwa 30 Sekunden unter Rühren mitbraten. Frühlingszwiebeln, Paprika und Chili zufügen und etwa 2 Minuten unter ständigem Rühren braten. Die Tofuwürfel und 50 g geröstete, gesalzene Erdnusskerne zugeben. Die vorbereitete Sauce angießen und etwa 1 Minute weiterbraten, bis sie eindickt und alles überzieht. Mit Salz abschmecken und sofort mit Reis servieren."
+        }
+      ],
+      "illustration": "assets/illustrations/tofu-kung-pao.jpg",
+      "generated_pdf": "downloads/tofu-kung-pao-szechuanpfeffer.pdf"
+    },
+    {
+      "title": "Marmorkuchen",
+      "category": "sweet",
+      "servings": "Nicht angegeben",
+      "time": "Ca. 50 Minuten Backzeit",
+      "source_name": "Geteilter ChatGPT-Chat · WhatsApp Christine Hunger",
+      "source_url": "https://chatgpt.com/s/t_6b340abdd2b081918c6dc3e830641a7c",
+      "notes": "Der geteilte Chat nennt Milch und Joghurt nach Gefühl sowie Kakaopulver für die optionale Marmorierung ohne Mengenangabe. Das verlinkte Sanella-Rezept verwendet andere Mengen.",
+      "ingredients": {
+        "Für den Teig": [
+          "250 g zimmerwarme Butter",
+          "250 g Zucker",
+          "1 Päckchen Vanillezucker",
+          "4 Eier",
+          "250 g Mehl",
+          "¾ Päckchen Backpulver",
+          "1 Prise Salz",
+          "Etwas Milch",
+          "Joghurt nach Gefühl"
+        ],
+        "Optional": [
+          "Kakaopulver für die Marmorierung, Menge nicht angegeben"
+        ]
+      },
+      "id": "900000004",
+      "illustration": "assets/illustrations/marmorkuchen.webp",
+      "generated_pdf": "downloads/marmorkuchen.pdf",
+      "steps": [
+        {
+          "title": "Butter aufschlagen",
+          "body": "250 g zimmerwarme Butter schaumig rühren. 250 g Zucker und 1 Päckchen Vanillezucker einrühren. 4 Eier einzeln unterrühren."
+        },
+        {
+          "title": "Teig fertigstellen",
+          "body": "250 g Mehl, ¾ Päckchen Backpulver und 1 Prise Salz einrühren. Etwas Milch zugeben, bis der Teig schwer vom Löffel fällt. Joghurt nach Gefühl unterrühren."
+        },
+        {
+          "title": "Marmorieren",
+          "body": "Nach Wunsch einen Teil des Teiges mit Kakaopulver vermischen und hellen und dunklen Teig abwechselnd in eine gefettete und gemehlte Form geben."
+        },
+        {
+          "title": "Backen",
+          "body": "Bei 180 °C Ober-/Unterhitze etwa 50 Minuten backen und mit der Stäbchenprobe prüfen."
+        }
+      ]
     }
   ],
   "products": [],
