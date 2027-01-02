@@ -184,6 +184,52 @@
           "body": "Bei 180 °C Ober-/Unterhitze etwa 50 Minuten backen und mit der Stäbchenprobe prüfen."
         }
       ]
+    },
+    {
+      "title": "Käsekuchen à la Petra",
+      "category": "sweet",
+      "servings": "Nicht angegeben",
+      "time": "Ca. 50 Minuten Backzeit plus Vorbacken",
+      "source_name": "Handschriftliches Rezept · WhatsApp-Gruppe Christine Hunger",
+      "source_url": null,
+      "notes": "Die Vorlage nennt für das kurze Vorbacken keine Temperatur oder Dauer. Die Größe der Tasse und der Packungen ist nicht angegeben.",
+      "ingredients": {
+        "Für den Teig": [
+          "200 g Mehl",
+          "80 g Butter",
+          "80 g Zucker",
+          "1 Ei",
+          "1 TL Backpulver"
+        ],
+        "Für den Quarkguss": [
+          "500 g Quark",
+          "100 g Zucker",
+          "2 Eier",
+          "1 Vanillezucker",
+          "1 Vanillepuddingpulver",
+          "500 ml Milch",
+          "¾ Tasse Öl",
+          "1 Prise Salz",
+          "Saft von 1 Zitrone"
+        ]
+      },
+      "id": "900000005",
+      "illustration": "assets/illustrations/kaesekuchen-a-la-petra.webp",
+      "generated_pdf": "downloads/kaesekuchen-a-la-petra.pdf",
+      "steps": [
+        {
+          "title": "Teig kneten und vorbacken",
+          "body": "200 g Mehl, 80 g Butter, 80 g Zucker, 1 Ei und 1 TL Backpulver verkneten. Den Teig kurz vorbacken."
+        },
+        {
+          "title": "Quarkguss zubereiten",
+          "body": "500 g Quark, 100 g Zucker, 2 Eier, 1 Vanillezucker, 1 Vanillepuddingpulver, 500 ml Milch, ¾ Tasse Öl, 1 Prise Salz und den Saft von 1 Zitrone zu einem glatten Guss verrühren."
+        },
+        {
+          "title": "Backen",
+          "body": "Den Quarkguss auf den vorgebackenen Teig geben und bei etwa 200 °C ungefähr 50 Minuten backen."
+        }
+      ]
     }
   ],
   "products": [],
